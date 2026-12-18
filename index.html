@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de Cajero – Banco Futuro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Banco Apruebame </h1>
+  <p>Simulador de cajero automático</p>
+</header>
+
+<main class="card">
+  <div class="saldo">
+    <span>Saldo disponible</span>
+    <strong id="saldo">$0.00</strong>
+  </div>
+
+  <h3>Condiciones de retiro</h3>
+  <div class="datos">
+    <div class="dato">
+      <span>Retiro mínimo</span>
+      <strong id="minimo">$0.00</strong>
+    </div>
+    <div class="dato">
+      <span>Retiro máximo por operación</span>
+      <strong id="maximo">$0.00</strong>
+    </div>
+    <div class="dato">
+      <span>Comisión por retiro</span>
+      <strong id="comision">$0.00</strong>
+    </div>
+  </div>
+
+  <h3>Seleccione el importe que desea retirar</h3>
+  <div class="montos">
+    <button type="button" class="monto" data-valor="55">Bs 55</button>
+    <button type="button" class="monto" data-valor="100">Bs 100</button>
+    <button type="button" class="monto" data-valor="200">Bs 200</button>
+    <button type="button" class="monto" data-valor="500">Bs 500</button>
+  </div>
+
+  <label for="importe">Otro Importe</label>
+  <input type="number" id="importe" min="0" step="any" placeholder="Escriba el importe">
+  <button id="btnRetirar" type="button">Retirar dinero</button>
+  <div id="mensaje" class="msg"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
